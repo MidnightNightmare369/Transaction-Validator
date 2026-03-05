@@ -1,9 +1,9 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.37012.4 d17.14
+VisualStudioVersion = 17.14.37012.4
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppLecturaTxt", "AppLecturaTxt.csproj", "{D27EDE83-B215-4E06-8CC0-47ED212E1046}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TransactionValidatorCore", "TransactionValidatorCore.csproj", "{D27EDE83-B215-4E06-8CC0-47ED212E1046}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
